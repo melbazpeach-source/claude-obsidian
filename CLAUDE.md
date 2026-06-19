@@ -57,6 +57,9 @@ Do NOT read the wiki for general coding questions or things already in this proj
 | `/save` | File the current conversation as a structured wiki note |
 | `/autoresearch [topic]` | Autonomous research loop: search, fetch, synthesize, file |
 | `/canvas` | Visual layer: add images, PDFs, notes to Obsidian canvas |
+| `distill this` | Extract decisions, insights, actions, open threads, and facts from a long conversation |
+| `Flow: A(...) -> B(...)` | Run the Sequential Chains content pipeline (research, outline, write, SEO, review) |
+| `run system diagnostic` | Pre-flight runtime health check with GO/CAUTION/NO-GO and workarounds |
 
 ## MCP (Optional)
 

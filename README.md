@@ -12,7 +12,7 @@
 
 Claude + Obsidian knowledge companion. A running notetaker that builds and maintains a persistent, compounding wiki vault. Every source you add gets integrated. Every question you ask pulls from everything that has been read. Knowledge compounds like interest.
 
-Based on [Andrej Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). **11 skills. Zero manual filing. Multi-agent support. Optional [DragonScale Memory](docs/dragonscale-guide.md) extension** (log folds, deterministic page addresses, semantic tiling lint, boundary-first autoresearch).
+Based on [Andrej Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). **14 skills. Zero manual filing. Multi-agent support. Optional [DragonScale Memory](docs/dragonscale-guide.md) extension** (log folds, deterministic page addresses, semantic tiling lint, boundary-first autoresearch).
 
 ---
 
@@ -132,6 +132,9 @@ Then scaffold the full wiki structure.
 | `/canvas from banana` | Capture recently generated images onto the canvas |
 | `lint the wiki` | Health check: orphans, dead links, gaps, suggestions |
 | `update hot cache` | Refresh hot.md with latest context summary |
+| `distill this` | Extract decisions, insights, actions, open threads, and facts from a long conversation |
+| `Flow: A(...) -> B(...) -> C(...)` | Run the Sequential Chains content pipeline (research, outline, write, SEO, review) |
+| `run system diagnostic` | Pre-flight runtime health check: tests tools, times them, gives GO/CAUTION/NO-GO |
 
 > **Want more?** [claude-canvas](https://github.com/AgriciDaniel/claude-canvas) adds 12 templates, 6 layout algorithms, AI image generation, presentations, and full canvas orchestration. Install both — they complement each other.
 
@@ -298,9 +301,12 @@ claude-obsidian/
 │   ├── autoresearch/            # /autoresearch: autonomous research loop
 │   │   └── references/
 │   │       └── program.md       # configurable research objectives
-│   └── canvas/                  # /canvas: visual layer (images, PDFs, notes)
-│       └── references/
-│           └── canvas-spec.md   # Obsidian canvas JSON format reference
+│   ├── canvas/                  # /canvas: visual layer (images, PDFs, notes)
+│   │   └── references/
+│   │       └── canvas-spec.md   # Obsidian canvas JSON format reference
+│   ├── chatdistill/             # distill: extract signal from long conversations
+│   ├── ai-content-writer/       # Sequential Chains content pipeline
+│   └── system-diagnostic/       # pre-flight runtime health check
 ├── agents/
 │   ├── wiki-ingest.md           # parallel ingestion agent
 │   └── wiki-lint.md             # health check agent
